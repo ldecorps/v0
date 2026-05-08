@@ -1,0 +1,17 @@
+[
+{
+  "directory": "/Users/ldecorps/projects/v0/build",
+  "command": "/Library/Developer/CommandLineTools/usr/bin/cc  -I/Users/ldecorps/projects/v0  -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX11.0.sdk -std=c11 -o CMakeFiles/hello_lib.dir/hello.c.o -c /Users/ldecorps/projects/v0/hello.c",
+  "file": "/Users/ldecorps/projects/v0/hello.c"
+},
+{
+  "directory": "/Users/ldecorps/projects/v0/build",
+  "command": "/Library/Developer/CommandLineTools/usr/bin/cc  -I/Users/ldecorps/projects/v0  -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX11.0.sdk -std=c11 -o CMakeFiles/test_hello.dir/test_hello.c.o -c /Users/ldecorps/projects/v0/test_hello.c",
+  "file": "/Users/ldecorps/projects/v0/test_hello.c"
+},
+{
+  "directory": "/Users/ldecorps/projects/v0/build",
+  "command": "/Library/Developer/CommandLineTools/usr/bin/cc  -I/Users/ldecorps/projects/v0  -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX11.0.sdk -std=c11 -o CMakeFiles/hello.dir/main.c.o -c /Users/ldecorps/projects/v0/main.c",
+  "file": "/Users/ldecorps/projects/v0/main.c"
+}
+]
